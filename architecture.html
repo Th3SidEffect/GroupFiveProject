@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture | IMGBar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500&amp;family=Playfair+Display:ital,wght@0,600;0,700&amp;display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    
+<header class="header">
+
+    <div class="header-text">
+        <img src="project logo.png" alt="IMGBar Logo" class="logo" height = "120px" width = "120px">
+
+        <div>
+            <h1>IMGBar</h1>
+            <p id="subtitle">Where Every Picture Tells a Story</p>
+            <br>
+            <p id="tag">A curated collection of moments, perspectives and visual stories.</p>
+        </div>
+    </div>
+
+    <nav class="header-actions">
+        <a href="index.html" class="theme-btn">Home</a>
+    <button id="theme-toggle" class="theme-btn">
+        Toggle Dark Mode
+    </button>
+    </nav>
+
+</header>
+
+    <main>
+        <section class="intro">
+            <h2>Architecture</h2>
+            <p>Buildings, towers and bridges that show how design and engineering shape our surroundings.</p>
+        </section>
+
+        <div class="gallery-container">
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Architecture photograph 1" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Architecture photograph 2" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Architecture photograph 3" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Architecture photograph 4" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Architecture photograph 5" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1431576901776-e539bd916ba2?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Architecture photograph 6" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Architecture photograph 7" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Architecture photograph 8" class="gallery-img">
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p><strong>IMGBar</strong> · Where Every Picture Tells a Story</p>
+        <a href="index.html">Back to Home</a>
+    </footer>
+
+    <div id="lightbox" class="lightbox-hidden">
+        <div class="lightbox-controls">
+            <button id="zoom-out" class="control-btn">- Zoom</button>
+            <span id="zoom-text" class="zoom-text">100%</span>
+            <button id="zoom-in" class="control-btn">+ Zoom</button>
+            <button id="close-btn" class="control-btn close-btn">Close X</button>
+        </div>
+
+        <div class="lightbox-content">
+            <button id="prev-btn" class="nav-btn">&lt;</button>
+            <div class="lightbox-img-container">
+                <img id="lightbox-img" src="" alt="Enlarged view">
+            </div>
+            <button id="next-btn" class="nav-btn">&gt;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

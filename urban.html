@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban | IMGBar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500&amp;family=Playfair+Display:ital,wght@0,600;0,700&amp;display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    
+<header class="header">
+
+    <div class="header-text">
+        <img src="project logo.png" alt="IMGBar Logo" class="logo" height = "120px" width = "120px">
+
+        <div>
+            <h1>IMGBar</h1>
+            <p id="subtitle">Where Every Picture Tells a Story</p>
+            <br>
+            <p id="tag">A curated collection of moments, perspectives and visual stories.</p>
+        </div>
+    </div>
+
+    <nav class="header-actions">
+        <a href="index.html" class="theme-btn">Home</a>
+    <button id="theme-toggle" class="theme-btn">
+        Toggle Dark Mode
+    </button>
+    </nav>
+
+</header>
+
+    <main>
+        <section class="intro">
+            <h2>Urban</h2>
+            <p>City streets, skylines and everyday moments that capture the rhythm of urban life.</p>
+        </section>
+
+        <div class="gallery-container">
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Urban photograph 1" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Urban photograph 2" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Urban photograph 3" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Urban photograph 4" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Urban photograph 5" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Urban photograph 6" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Urban photograph 7" class="gallery-img">
+            </div>
+        </div>
+        <div class="gallery-card">
+            <div class="img-wrapper">
+                <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?q=80&amp;w=800&amp;auto=format&amp;fit=crop" alt="Urban photograph 8" class="gallery-img">
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p><strong>IMGBar</strong> · Where Every Picture Tells a Story</p>
+        <a href="index.html">Back to Home</a>
+    </footer>
+
+    <div id="lightbox" class="lightbox-hidden">
+        <div class="lightbox-controls">
+            <button id="zoom-out" class="control-btn">- Zoom</button>
+            <span id="zoom-text" class="zoom-text">100%</span>
+            <button id="zoom-in" class="control-btn">+ Zoom</button>
+            <button id="close-btn" class="control-btn close-btn">Close X</button>
+        </div>
+
+        <div class="lightbox-content">
+            <button id="prev-btn" class="nav-btn">&lt;</button>
+            <div class="lightbox-img-container">
+                <img id="lightbox-img" src="" alt="Enlarged view">
+            </div>
+            <button id="next-btn" class="nav-btn">&gt;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
